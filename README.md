@@ -1,7 +1,7 @@
 <h1 align="center">Farhan Khan</h1>
 
 <p align="center">
-  Software Engineering Student
+  Software Engineer
   <br />
   Curious about backend, infrastructure, developer tools, and thoughtful design.
 </p>
@@ -12,7 +12,7 @@
 
 CSE student enjoy building weird things that make me pull my hair and "under the hood" stuff. Been focused on backend engineering, trying infrastructure styled projects, developer tools to improve QoL, and open source.
 
-Outside programming, you'll usually find me reading philosophy, editing videos, or sketching. (and making playlists).
+Outside programming, you'll usually find me reading, editing videos, or sketching. (and making playlists).
 
 ---
 
@@ -33,26 +33,10 @@ Outside programming, you'll usually find me reading philosophy, editing videos, 
 
 ---
 
-## Featured Projects
-
-### 🎵 SongJump
-A Spotify → YouTube Music playlist converter with OAuth authentication and playlist synchronization.
-
-**Stack:** TypeScript • React • Python • Flask
-
----
-
-### 💳 Mini Wallet
-
-Built to understand authentication, transactions, API design, and backend architecture from the ground up.
-
-**Stack:** Go • PostgreSQL • Gin • React • Next.js
-
----
-
 ## Connect
 <p align="center">
   <a href="https://www.linkedin.com/in/farhan-khan15/">LinkedIn</a> •
   <a href="https://x.com/kooky_v0">X</a> •
   <a href="mailto:khanfarhan1510@gmail.com">Email</a>
+  <a href="https://fluffysce.vercel.app/">Portfolio</a>
 </p>
