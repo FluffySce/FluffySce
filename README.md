@@ -6,8 +6,6 @@
   Curious about backend, infrastructure, developer tools, and thoughtful design.
 </p>
 
----
-
 ## About
 
 CSE student enjoy building weird things that make me pull my hair and "under the hood" stuff. Been focused on backend engineering, trying infrastructure styled projects, developer tools to improve QoL, and open source.
@@ -21,8 +19,6 @@ Outside programming, you'll usually find me reading, editing videos, or sketchin
 <p>
   <img src="https://skillicons.dev/icons?i=go,ts,react,nextjs,python,postgres,docker,linux,git,figma&perline=5" />
 </p>
-
----
 
 ## Currently
 
