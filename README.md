@@ -37,6 +37,6 @@ Outside programming, you'll usually find me reading, editing videos, or sketchin
 <p align="center">
   <a href="https://www.linkedin.com/in/farhan-khan15/">LinkedIn</a> •
   <a href="https://x.com/kooky_v0">X</a> •
-  <a href="mailto:khanfarhan1510@gmail.com">Email</a>
+  <a href="mailto:khanfarhan1510@gmail.com">Email</a> •
   <a href="https://fluffysce.vercel.app/">Portfolio</a>
 </p>
